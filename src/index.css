@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@keyframes dice-roll {
+  0% { transform: rotate(0deg) scale(1); }
+  20% { transform: rotate(72deg) scale(1.1) translateY(-4px); }
+  40% { transform: rotate(144deg) scale(0.95) translateY(2px); }
+  60% { transform: rotate(216deg) scale(1.05) translateY(-3px); }
+  80% { transform: rotate(288deg) scale(0.98) translateY(1px); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+@keyframes dice-shake {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  15% { transform: translate(-4px, -3px) rotate(-8deg); }
+  30% { transform: translate(5px, 2px) rotate(6deg); }
+  45% { transform: translate(-3px, 4px) rotate(-5deg); }
+  60% { transform: translate(4px, -2px) rotate(10deg); }
+  75% { transform: translate(-2px, 3px) rotate(-7deg); }
+  90% { transform: translate(3px, -1px) rotate(4deg); }
+}
+
+.dice-rolling {
+  animation: dice-shake 0.3s ease-in-out infinite;
+}
+
+.dice-first-roll {
+  animation: dice-roll 0.4s ease-in-out infinite;
+}
